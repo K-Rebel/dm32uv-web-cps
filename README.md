@@ -1,2 +1,32 @@
-# dm32uv-web-cps
-Free browser-based CPS for the Baofeng DM-32UV — no install, programs factory firmware
+# DM-32UV & UV-5R Web CPS Studio
+
+A free browser-based programmer (CPS) for the Baofeng DM-32UV (DP570UV) running factory firmware, and the Baofeng UV-5R. Nothing to install — open the page in Chrome or Edge, plug in your programming cable, and read, edit, and write your radio over Web Serial.
+
+**Try it live:** https://dm32-program.netlify.app/
+**Demo video:** https://youtu.be/KKPmOAeWUWI
+
+## Features
+
+- Full codeplug read/write for the DM-32UV on factory firmware: channels, zones, contacts, RX groups, scan lists, and radio settings
+- UV-5R support in the same tool via the header profile switcher: 128 channels, clone-mode read/write with byte-for-byte read-back verification and a pre-write backup
+- Prebuilt 350+ channel library, RepeaterBook paste/CSV import, and CHIRP CSV import/export
+- Simulator mode — explore the tool and build a codeplug with no radio connected
+- Downloadable offline copy: a single HTML file that runs with no internet (Web Serial still works locally)
+- No account and no sign-up. Your codeplug never leaves your computer — all radio work happens locally in your browser
+
+## Requirements
+
+- Desktop Chrome, Edge, or another Chromium-based browser (Web Serial API)
+- A USB programming cable for your radio
+
+## Safety
+
+Always read your radio and save a backup before writing anything. Writes are verified by reading back.
+
+## Version
+
+Current release: v3.1. An update (v3.2) is planned for late December 2026.
+
+## License
+
+MIT — see the LICENSE file in this repository.
