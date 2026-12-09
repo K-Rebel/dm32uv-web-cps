@@ -1,8 +1,12 @@
 # DM-32UV & UV-5R Web CPS Studio
+![DM-32UV Web CPS Studio](screenshot.jpg)
 
 A free browser-based programmer (CPS) for the Baofeng DM-32UV (DP570UV) running factory firmware, and the Baofeng UV-5R. Nothing to install — open the page in Chrome or Edge, plug in your programming cable, and read, edit, and write your radio over Web Serial.
 
 **Try it live:** https://dm32-program.netlify.app/
+
+⭐ If this tool helps you, please star the repo — it helps other DM-32UV owners find it.
+
 **Demo video:** https://youtu.be/KKPmOAeWUWI
 
 ## Features
