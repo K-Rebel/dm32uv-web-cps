@@ -3,7 +3,7 @@
 
 A free browser-based programmer (CPS) for the Baofeng DM-32UV (DP570UV) running factory firmware, and the Baofeng UV-5R. Nothing to install — open the page in Chrome or Edge, plug in your programming cable, and read, edit, and write your radio over Web Serial.
 
-**Try it live:** https://dm32-program.netlify.app/
+**Try it live:** https://dm32-program.pages.dev/ (mirror/fallback: https://dm32-program.netlify.app/)
 
 ⭐ If this tool helps you, please star the repo — it helps other DM-32UV owners find it.
 
@@ -29,7 +29,7 @@ Always read your radio and save a backup before writing anything. Writes are ver
 
 ## Version
 
-Current release: v3.1. An update (v3.2) is planned for late December 2026.
+Current release: v4.0.
 
 ## License
 
