@@ -29,7 +29,7 @@ Always read your radio and save a backup before writing anything. Writes are ver
 
 ## Version
 
-Current release: v4.0.
+Current release: v4.0.1.
 
 ## License
 
