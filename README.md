@@ -7,11 +7,13 @@ A free browser-based programmer (CPS) for the Baofeng DM-32UV (DP570UV) running 
 
 ⭐ If this tool helps you, please star the repo — it helps other DM-32UV owners find it.
 
-**Demo video:** https://youtu.be/KKPmOAeWUWI
+**Proof video (60s, real read & verified write):** https://youtu.be/vcYYrYxnLkc
+**Demo/tour video:** https://youtu.be/KKPmOAeWUWI
 
 ## Features
 
-- Repeaters near my ZIP: type your ZIP code and get the nearest FM repeaters (2m/70cm) from a built-in HearHam dataset, tick the ones you want, and they land in a new zone ready to write — no CSV export or paste needed (FM only; DMR via RepeaterBook paste/CSV)
+- Repeaters near my ZIP: type your ZIP code and get the nearest FM repeaters (2m/70cm) from a built-in HearHam
+- dataset, tick the ones you want, and they land in a new zone ready to write — no CSV export or paste needed (FM only; DMR via RepeaterBook paste/CSV)
 - **What users are saying** - moderated feedback section.
 - Full codeplug read/write for the DM-32UV on factory firmware: channels, zones, contacts, RX groups, scan lists, and radio settings
 - UV-5R support in the same tool via the header profile switcher: 128 channels, clone-mode read/write with byte-for-byte read-back verification and a pre-write backup
