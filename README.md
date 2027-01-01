@@ -33,7 +33,7 @@ Always read your radio and save a backup before writing anything. Writes are ver
 
 ## Version
 
-Current release: v4.3.2.
+Current release: v4.4.4 (2026-12-31). Fixes untested-firmware (.050) Write/Restore Chrome gesture failure, regenerates contacts index (name + DMR ID sorted), RadioID import accepts user.csv / cbridge_user.csv / users.json, phone save-link banner, K7NAZ Williams repeater added. Hardware-tested read/write/contacts on .048; .050 fix targeted but not yet proven on .050 hardware.
 
 ## License
 
